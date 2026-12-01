@@ -1,0 +1,26 @@
+.resultado {
+    min-height: 24px;
+    margin: 8px 0 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.classificacoes {
+    margin-top: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #c9b797;
+    text-align: left;
+}
+
+th {
+    background-color: #ded1b6;
+}
